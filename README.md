@@ -8,6 +8,17 @@ The standalone site is in [index.html](index.html), with an identical copy in [d
 
 The same page is also served by the Spring Boot application.
 
+## Completed graduate team projects — Fall 2026
+
+| Project | Technologies | Evidence |
+|---|---|---|
+| CryptoZombies NFT Arena (CPSC 559) | Solidity, Web3.js, MetaMask, Truffle, Ganache | [Team source](https://github.com/LiamDwane/559-blockchain-midterm) · [My merged PR #2](https://github.com/LiamDwane/559-blockchain-midterm/pull/2) |
+| EvacPlan-CSUF (Knowledge Representation and Reasoning) | Python, PDDL, Fast Downward, VAL, Streamlit | [My fork](https://github.com/AmmarMohi01/emergencyevacuation) · [Team source](https://github.com/abdmuqeet-dev/EmergencyEvacuation) |
+
+Both projects were completed and presented for graduate coursework. CryptoZombies includes my verified wallet and marketplace contribution. EvacPlan is a collaborative educational simulation, with team membership credited in its original README.
+
+**Live portfolio:** https://ammar-mohiuddin-portfolio.vercel.app
+
 ## Run the Java application
 
 Requires Java 17+ and the included Gradle wrapper. Maven is an alternative.
