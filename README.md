@@ -4,7 +4,7 @@ A responsive, accessible personal engineering portfolio focused on software engi
 
 ## View the portfolio
 
-The standalone site is in [docs/index.html](docs/index.html). It has no JavaScript, external fonts, image downloads or backend dependencies. To view locally, open that file in a browser. GitHub Pages can serve main /docs after it is enabled in the repository settings.
+The standalone site is in [index.html](index.html), with an identical copy in [docs/index.html](docs/index.html). It has no JavaScript, external fonts, image downloads or backend dependencies. Open either file locally. GitHub Pages is configured to publish from the repository root; the existing custom domain settings are preserved. Check the Pages deployment for the live URL.
 
 The same page is also served by the Spring Boot application.
 
@@ -31,4 +31,4 @@ On Windows use `gradlew.bat bootRun`. Visit http://localhost:8080/ (or the confi
 
 Public source links point to existing repositories. The team capstone and graduate research are described without exposing private source, student identifiers or unpublished research. Learning examples retain their upstream attribution.
 
-The original site fragments and assets remain in Git history and in the source tree for reference; the new page is intentionally self-contained. Build and live Pages deployment have not been verified in this revision.
+The original site fragments and assets remain in Git history and in the source tree for reference; the new page is intentionally self-contained. CI builds and checks the Java routes and verifies all three HTML copies remain identical. See the Actions tab for current results.

@@ -16,6 +16,8 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Verify static and Spring versions match
-        run: cmp docs/index.html src/main/resources/templates/index.html
+        run: |
+          cmp index.html docs/index.html
+          cmp docs/index.html src/main/resources/templates/index.html
       - name: Test Java routes and build
         run: bash ./gradlew test bootJar --no-daemon
